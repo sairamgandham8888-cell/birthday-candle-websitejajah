@@ -1,1 +1,46 @@
+<!DOCTYPE html><html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🎂 Birthday Celebration</title>
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  overflow: hidden;
+}.container { display: flex; justify-content: center; align-items: center; height: 100vh; flex-direction: column; text-align: center; }
 
+.glass { background: rgba(255,255,255,0.2); backdrop-filter: blur(15px); padding: 20px; border-radius: 20px; box-shadow: 0 8px 32px rgba(0,0,0,0.2); }
+
+input, button { padding: 10px; margin: 10px; border-radius: 10px; border: none; font-size: 16px; }
+
+button { background: #ff4081; color: white; cursor: pointer; }
+
+#cakeSection { display: none; }
+
+.cake { width: 200px; height: 200px; background: #8B4513; border-radius: 20px; position: relative; margin: auto; }
+
+.candle { width: 10px; height: 40px; background: white; position: absolute; top: -40px; }
+
+.flame { width: 10px; height: 15px; background: orange; border-radius: 50%; position: absolute; top: -15px; animation: flicker 0.2s infinite alternate; }
+
+@keyframes flicker { from { transform: scale(1); } to { transform: scale(1.2); } }
+
+.hidden { display: none; }
+
+#message { font-size: 22px; margin-top: 20px; color: white; }
+
+</style>
+</head>
+<body><div class="container" id="landing">
+  <div class="glass">
+    <h1>🎉 Birthday Celebration</h1>
+    <input id="name" placeholder="Enter Name">
+    <input id="age" placeholder="Enter Age" type="number">
+    <br>
+    <button onclick="startCelebration()">Start Celebration</button>
+  </div>
+</div><div class="container" id="cakeSection">
+  <div class="cake" onclick="cutCake()">
+    <div class="candle" style="left:50px">
